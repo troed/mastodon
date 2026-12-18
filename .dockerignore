@@ -34,3 +34,7 @@ storybook-static
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+.scratch/
+BRIEF.md
+HANDOVER.md
+scripts/
